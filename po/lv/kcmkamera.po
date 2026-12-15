@@ -7,13 +7,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkamera\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-18 00:42+0000\n"
-"PO-Revision-Date: 2026-11-03 15:21+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -71,8 +72,8 @@ msgid ""
 "<br><br>The availability of this feature and the contents of the "
 "Configuration dialog depend on the camera model."
 msgstr ""
-"Nospiediet šo pogu, lai rediģētu atlasītā fotoaparāta konfigurāciju. <br> "
-"<br> Šīs iespējas pieejamība un konfigurācijas loga saturs ir atkarīgi no "
+"Nospiediet šo pogu, lai rediģētu atlasītā fotoaparāta konfigurāciju."
+"<br><br>Šīs iespējas pieejamība un konfigurācijas loga saturs ir atkarīgi no "
 "fotoaparāta modeļa."
 
 #: kamera.cpp:139
@@ -88,7 +89,7 @@ msgid ""
 "Information dialog depend on the camera model."
 msgstr ""
 "Nospiediet šo pogu, lai apskatītu atlasītā fotoaparāta pašreizējā stāvokļa "
-"kopsavilkumu.<br> <br>Šīs iespējas pieejamība un informācijas loga saturs ir "
+"kopsavilkumu.<br><br>Šīs iespējas pieejamība un informācijas loga saturs ir "
 "atkarīgi no fotoaparāta modeļa."
 
 #: kamera.cpp:149
@@ -146,8 +147,8 @@ msgid ""
 "Unable to initialize camera. Check your port settings and camera "
 "connectivity and try again."
 msgstr ""
-"Neizdevās inicializēt fotoaparātu. Pārbaudiet pieslēgumvietas iestatījumus "
-"un savienojumu ar fotoaparātu un mēģiniet vēlreiz."
+"Neizdevās inicializēt fotoaparātu. Pārbaudiet pieslēgvietas iestatījumus un "
+"savienojumu ar fotoaparātu un mēģiniet vēlreiz."
 
 #: kameradevice.cpp:175
 #, kde-format
@@ -177,7 +178,7 @@ msgstr "Nezināma pieslēgvieta"
 #: kameradevice.cpp:310
 #, kde-format
 msgid "Select Camera Device"
-msgstr "Izvēlieties fotoaparāta ierīci"
+msgstr "Izvēlēties fotoaparāta ierīci"
 
 #: kameradevice.cpp:328
 #, kde-format
@@ -188,7 +189,7 @@ msgstr "Atbalstītie fotoaparāti"
 #: kameradevice.cpp:338
 #, kde-format
 msgid "Filter by name…"
-msgstr "Filter by name…"
+msgstr "Filtrēt pēc nosaukuma…"
 
 #: kameradevice.cpp:362 kameradevice.cpp:389
 #, kde-format
@@ -211,8 +212,8 @@ msgid ""
 "If this option is checked, the camera has to be connected to one of the "
 "computer's USB ports, or to a USB hub."
 msgstr ""
-"Ja ir atzīmēta šī iespēja, fotoaparātam ir jābūt pieslēgtam pie kāda no "
-"datora USB portiem vai USB centrmezgla."
+"Ja ir atzīmēta šī iespēja, fotoaparātam ir jābūt pieslēgtam pie kādas no "
+"datora USB pieslēgvietām vai USB centrmezgla."
 
 #: kameradevice.cpp:380
 #, kde-format
@@ -232,7 +233,7 @@ msgstr "Pieslēgvieta:"
 #: kameradevice.cpp:409
 #, kde-format
 msgid "Specify here the serial port to which you connect the camera."
-msgstr "Te norādiet seriālo pieslēgvietu, pie kuras pieslēdza fotoaparātu."
+msgstr "Te norādiet seriālo pieslēgvietu, pie kuras pievienojat fotoaparātu."
 
 #: kameradevice.cpp:416
 #, kde-format
