@@ -46,6 +46,10 @@
   <name xml:lang="sa">कॅमेरा</name>
   <name xml:lang="sk">Kamera</name>
   <name xml:lang="sl">Kamera</name>
+  <name xml:lang="sr">Камера</name>
+  <name xml:lang="sr-Latn">Kamera</name>
+  <name xml:lang="sr-ijekavian">Камера</name>
+  <name xml:lang="sr-ijekavianlatin">Kamera</name>
   <name xml:lang="sv">Kamera</name>
   <name xml:lang="tr">Kamera</name>
   <name xml:lang="uk">Kamera</name>
@@ -91,6 +95,10 @@
   <summary xml:lang="sa">KDE अनुप्रयोगेषु Picture Transfer Protocol (PTP) समर्थयितुं प्लगिन्</summary>
   <summary xml:lang="sk">Plugin na podporu protokolu PTP v KDE aplikáciách</summary>
   <summary xml:lang="sl">Vtičnik za podporo protokola za prenos slike (PTP) v aplikacijah KDE</summary>
+  <summary xml:lang="sr">Прикључак за подршку протокола за пренос слика (PTP) у КДЕ програмима</summary>
+  <summary xml:lang="sr-Latn">Priključak za podršku protokola za prenos slika (PTP) u KDE programima</summary>
+  <summary xml:lang="sr-ijekavian">Прикључак за подршку протокола за пренос слика (PTP) у КДЕ програмима</summary>
+  <summary xml:lang="sr-ijekavianlatin">Priključak za podršku protokola za prenos slika (PTP) u KDE programima</summary>
   <summary xml:lang="sv">Ett insticksprogram för att stödja bildöverföringsprotokollet (Picture Transfer Protocol, PTP) i KDE-program</summary>
   <summary xml:lang="tr">KDE uygulamalarında Resim Aktarma Protokolünü (PTP) desteklemek için bir eklenti</summary>
   <summary xml:lang="ug">KDE پىروگراممىسىدا رەسىم يوللاش كېلىشىمى (PTP) نى قوللايدىغان قىستۇرما</summary>
@@ -136,6 +144,10 @@
     <p xml:lang="sa">चित्रस्थापनप्रोटोकॉल (PTP) इति कॅमेरायन्त्रैः सह वार्तालापस्य प्राचीनपद्धतिः । कामेरा एतेन प्रोटोकॉलेन सह कॅमेरायन्त्रेषु पठितुं लिखितुं च विन्याससाधनं KIO कार्यकर्ता च प्रदाति ।</p>
     <p xml:lang="sk">Picture Transfer Protocol (PTP) je staršou metódou komunikácie s kamerovými zariadeniami. Kamera poskytuje konfiguračný nástroj a kio slave na čítanie a zápis do kamerových zariadení pomocou tohto protokolu.</p>
     <p xml:lang="sl">Protokol za prenos slike (PTP) je starejši način komunikacije z napravami s kamero. Kamera ponuja orodje za nastavitve in kio odjemalca za branje in pisanje na naprave s kamero s tem protokolom.</p>
+    <p xml:lang="sr">Протокол за пренос слика (PTP) старији је начин комуникације са фотоапаратима. Камера пружа алатку за подешавање и У/И захват за читање и писање на фотоапаратима преко овог протокола.</p>
+    <p xml:lang="sr-Latn">Protokol za prenos slika (PTP) stariji je način komunikacije sa fotoaparatima. Kamera pruža alatku za podešavanje i U/I zahvat za čitanje i pisanje na fotoaparatima preko ovog protokola.</p>
+    <p xml:lang="sr-ijekavian">Протокол за пренос слика (PTP) старији је начин комуникације са фотоапаратима. Камера пружа алатку за подешавање и У/И захват за читање и писање на фотоапаратима преко овог протокола.</p>
+    <p xml:lang="sr-ijekavianlatin">Protokol za prenos slika (PTP) stariji je način komunikacije sa fotoaparatima. Kamera pruža alatku za podešavanje i U/I zahvat za čitanje i pisanje na fotoaparatima preko ovog protokola.</p>
     <p xml:lang="sv">Bildöverföringsprotokollet (Picture Transfer Protocol, PTP) är en äldre metod för att kommunicera med kameraenheter. Kamera tillhandahåller ett inställningsverktyg och I/O-arbetare för att läsa och skriva till kameraenheter med protokollet.</p>
     <p xml:lang="tr">Resim Aktarma Protokolü (PTP), kamera aygıtları ile konuşmak için eskice bir yöntemdir. Kamera, bu protokolü kullanan aygıtlarla konuşmak için bir yapılandırma aracı ve KIO işçisi sağlar.</p>
     <p xml:lang="uk">Протокол передавання зображень (PTP) є застарілим способом обміну даними із пристроями для знімання зображень. Kamera є інструментом налаштовування та підлеглим засобом введення-виведення даних для читання і запису даних на основі цього протоколу.</p>
