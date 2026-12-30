@@ -194,7 +194,7 @@ msgid ""
 "computer's serial ports (known as COM ports in Microsoft Windows.)"
 msgstr ""
 "Agar bu parametr belgilansa, kamera kompyuterning ketma-ket portlaridan "
-"biriga (Microsoft Windowsʼda COM portlari deb ataladi) ulangan bölişi kerak."
+"biriga (Microsoft Windowsda COM portlari deb ataladi) ulangan bölişi kerak."
 
 #: kameradevice.cpp:377
 #, kde-format
